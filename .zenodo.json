@@ -1,0 +1,41 @@
+{
+  "title": "Tau Core Paper 38: Testing the Cosmological Acceleration Scale with LIGO-Virgo-KAGRA GWTC-6.0 Standard Sirens and SPARC-175 GOLD Galaxies",
+  "description": "Four-gate hostile-audited Bayesian test combining the published December 2026 LIGO-Virgo-KAGRA GWTC-6.0 standard-siren Hubble constant measurement (arXiv:2612.23218, 303 sirens, H0 = 71.9 +8.8/-6.3 km/s/Mpc, 68.3% equal-tailed CI) with exact hierarchical Laplace likelihoods from the SPARC-175 rotation-curve atlas (C149: GOLD_eD<=7%, 30 galaxies / 505 points; GOLD_GAS_15; and all 5 unclamped Q1/2 tiers). Using three exact quantile-matched asymmetric H0 PDF reconstructions (shifted lognormal, quantile-matched split-normal, and log-space split-normal), zero double-counting across chronological catalogs (GW170817, GWTC-3, GWTC-4.0, GWTC-6.0), extended 41-point [0.45, 2.20]e-10 exact Laplace curves, and 15-point Gauss-Hermite multiplicative log-normal systematic convolution (ZP=1.5%, SPS=0.05 dex), we find: (1) GWTC-6.0 leaves Tau Core K4_OCSR (c H0 sqrt(Omega_L0) * 5 sqrt(3)/48) and Verlinde pi/3 (c H0 sqrt(Omega_L0)/6) statistically tied (dlogZ = -0.076 stat / -0.086 log-sys nats; 3-PDF spread 0.036 nats, GWTC6_DECISIVELY_SEPARATES_K4_VS_VERLINDE = false); (2) K4_OCSR is weakly favored over Verlinde cH0/6 (+1.286 stat / +1.083 log-sys nats), strongly favored stat-only (+8.237 nats) and moderately favored with log-normal systematics (+4.699 nats, Trotta 2008 scale) over fixed empirical a0 = 1.20e-10 m/s^2; (3) inverted H0 posteriors from SPARC GOLD_eD<=7% (log-sys) place K4_OCSR at 67.53 +4.37/-4.09 km/s/Mpc (+0.04 sigma vs. Planck18) and Verlinde pi/3 at 73.10 +4.73/-4.43 km/s/Mpc (+0.02 sigma vs. SH0ES); and (4) reaching 3-sigma separation of the 7.93% K4-vs-Verlinde split requires BOTH JWST+SKA 300 ultra-gas-rich galaxies (2.31% a0 precision) AND <=1% bright-siren H0 precision (3G ET/CE, Z = 3.08 sigma; dark/spectral sirens face ~2-3% systematics floors). GWTC-6.0 >100 Msun IMBHs and negative effective spins (GW250813, GW250818) are astrophysical binary-formation observables and NOT Tau Core predictions. Report SHA-256 prefix: 4ef0296398bf6754. Strictly epistemic: NATURE_LEVEL_CLOSURE = false, CLAY_MILLENNIUM_SOLVED = false.",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "version": "v1.0.0",
+  "publication_date": "2026-12-19",
+  "creators": [
+    {
+      "name": "Olcsák, József",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0003-7311-6522"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "access_right": "open",
+  "keywords": [
+    "Tau Core",
+    "GWTC-6.0",
+    "LIGO-Virgo-KAGRA",
+    "Standard Sirens",
+    "Hubble Tension",
+    "SPARC-175",
+    "Radial Acceleration Relation",
+    "Verlinde Entropic Gravity",
+    "Bayesian Model Comparison",
+    "AQUAL"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24857550",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.24286415",
+      "relation": "isReferencedBy",
+      "scheme": "doi"
+    }
+  ]
+}
