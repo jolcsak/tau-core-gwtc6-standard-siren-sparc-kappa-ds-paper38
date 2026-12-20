@@ -36,6 +36,11 @@
       "identifier": "10.5281/zenodo.24286415",
       "relation": "isReferencedBy",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/jolcsak/tau-core-gwtc6-standard-siren-sparc-kappa-ds-paper38",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
     }
   ]
 }

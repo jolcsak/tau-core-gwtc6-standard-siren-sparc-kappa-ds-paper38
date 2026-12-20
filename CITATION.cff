@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this paper or reproducibility package, please cite it using the metadata below."
+title: "Testing the Cosmological Acceleration Scale with LIGO-Virgo-KAGRA GWTC-6.0 Standard Sirens and SPARC-175 GOLD Galaxies"
+version: "1.0.0"
+date-released: "2026-12-20"
+doi: 10.5281/zenodo.25439051
+license: CC-BY-4.0
+repository-code: "https://github.com/jolcsak/tau-core-gwtc6-standard-siren-sparc-kappa-ds-paper38"
+url: "https://zenodo.org/records/25439051"
+authors:
+  - family-names: "Olcsák"
+    given-names: "József"
+    orcid: "https://orcid.org/0009-0003-7311-6522"
+    affiliation: "Independent Researcher"
+keywords:
+  - Tau Core
+  - GWTC-6.0
+  - LIGO-Virgo-KAGRA
+  - standard sirens
+  - Hubble tension
+  - SPARC-175
+  - radial acceleration relation
+  - Verlinde entropic gravity
+  - Bayesian model comparison

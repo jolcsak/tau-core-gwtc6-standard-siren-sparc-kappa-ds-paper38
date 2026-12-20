@@ -5,8 +5,11 @@
 **Cím (HU):** *A kozmológiai gyorsulási skála tesztelése a LIGO–Virgo–KAGRA GWTC-6.0 standard szirénáival és a SPARC-175 GOLD galaxisokkal: a Tau Core `K4_OCSR` és a Verlinde `π/3` pontos, ferdeség-megőrző Bayes-összehasonlítása*
 
 **Author:** József Olcsák (`ORCID: 0009-0003-7311-6522`, `jolcsak@gmail.com`)  
-**Version:** `v1.0.0` (`2026-12-19`, local preprint; no remote push or Zenodo upload yet)  
-**Audit provenance:** Round-2 hostile Gate-4 Stage-A `PASS` (`CRITICAL: 0, MAJOR: 0, MINOR: 0`), `report_sha256_16 = 4ef0296398bf6754`
+**Version:** `v1.0.0` (`2026-12-20`, published on Zenodo & GitHub)  
+**Zenodo Record DOI:** [`10.5281/zenodo.25439051`](https://doi.org/10.5281/zenodo.25439051) (`https://zenodo.org/records/25439051`)  
+**Zenodo Concept DOI:** [`10.5281/zenodo.25439050`](https://doi.org/10.5281/zenodo.25439050)  
+**GitHub Repository:** [`jolcsak/tau-core-gwtc6-standard-siren-sparc-kappa-ds-paper38`](https://github.com/jolcsak/tau-core-gwtc6-standard-siren-sparc-kappa-ds-paper38)  
+**Audit provenance:** Round-2 hostile Gate-4 Stage-A `PASS` (`0/0/0`) & Stage-B `PASS` (`0/0/2`), `report_sha256_16 = 4ef0296398bf6754`
 
 ## Key Result & Epistemic Boundaries
 
